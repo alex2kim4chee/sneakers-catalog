@@ -1,9 +1,9 @@
 {
   "base": "USD",
   "quote": "RUB",
-  "rate": 82.7717,
-  "rateDate": "2026-12-11",
+  "rate": 82.7937,
+  "rateDate": "2026-12-12",
   "source": "ЦБ РФ",
   "sourceHost": "cbr.ru",
-  "fetchedAt": "2026-12-10T21:57:28.708903+00:00"
+  "fetchedAt": "2026-12-11T22:52:14.355723+00:00"
 }
